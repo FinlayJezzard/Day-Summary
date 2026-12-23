@@ -1,0 +1,49 @@
+[
+  {
+    "Name": "Everything (API, Worker, React)",
+    "Projects": [
+      {
+        "Path": "DaySummary.API\\DaySummary.API.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "DaySummary.Service\\DaySummary.Service.csproj",
+        "Action": "Start",
+        "DebugTarget": "DaySummary.Service"
+      },
+      {
+        "Path": "DaySummary.React\\daysummary.react.esproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Api, React - IIS",
+    "Projects": [
+      {
+        "Path": "DaySummary.API\\DaySummary.API.csproj",
+        "Action": "Start",
+        "DebugTarget": "IIS Express"
+      },
+      {
+        "Path": "DaySummary.React\\daysummary.react.esproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Api, React - Docker",
+    "Projects": [
+      {
+        "Path": "DaySummary.API\\DaySummary.API.csproj",
+        "Action": "Start",
+        "DebugTarget": "Container (Dockerfile)"
+      },
+      {
+        "Path": "DaySummary.React\\daysummary.react.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

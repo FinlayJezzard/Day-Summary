@@ -1,0 +1,21 @@
+{
+    "$schema": "https://raw.githubusercontent.com/DotNetAnalyzers/StyleCopAnalyzers/master/StyleCop.Analyzers/StyleCop.Analyzers/Settings/stylecop.schema.json",
+    "settings": {
+        "documentationRules": {
+            "companyName": "MyCompany",
+            "copyrightText": "Copyright © {year}",
+            "documentExposedElements": true,
+            "documentInternalElements": false,
+            "variables": {
+              "year": "2026"
+            }
+        },
+        "orderingRules": {
+            "usingDirectivesPlacement": "outsideNamespace",
+            "systemUsingDirectivesFirst": true
+        },
+        "namingRules": {
+            "includeInferredTupleElementNames": true
+        }
+    }
+}

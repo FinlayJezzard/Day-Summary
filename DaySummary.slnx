@@ -1,0 +1,178 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Debug All PostGres" />
+    <BuildType Name="Debug All SqlServer" />
+    <BuildType Name="Debug API React PostGres" />
+    <BuildType Name="Debug API React SqlServer" />
+    <BuildType Name="Debug Service PostGres" />
+    <BuildType Name="Debug Service SqlServer" />
+    <BuildType Name="Release" />
+    <BuildType Name="Release All PostGres" />
+    <BuildType Name="Release All SqlServer" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="stylecop.json" />
+  </Folder>
+  <Project Path="DaySummary.Test/DaySummary.Test.csproj" Id="27705464-fed9-4052-887e-0eb46281694c">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.API/DaySummary.API.csproj">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+    <Build Solution="Debug Service PostGres|*" Project="false" />
+    <Build Solution="Debug Service SqlServer|*" Project="false" />
+  </Project>
+  <Project Path="DaySummary.Application.API/DaySummary.Application.API.csproj" Id="d761238d-a0b8-476e-bf2c-45aa53124fe6">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.Application.Service/DaySummary.Application.Service.csproj" Id="5566d606-76f8-496f-9f3b-fb9ec0f45d61">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.Application/DaySummary.Application.csproj" Id="4658e471-b088-4563-922d-0f57ec8f5dad">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.Data.Migrations.PostGres/DaySummary.Data.Migrations.PostGres.csproj" Id="3508e791-d201-4011-8d0b-5a009b351b35">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug PostGres" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release PostGres" />
+    <Build Solution="Debug All SqlServer|*" Project="false" />
+    <Build Solution="Debug API React SqlServer|*" Project="false" />
+    <Build Solution="Debug Service SqlServer|*" Project="false" />
+    <Build Solution="Release All SqlServer|*" Project="false" />
+  </Project>
+  <Project Path="DaySummary.Data.Migrations.SqlServer/DaySummary.Data.Migrations.SqlServer.csproj" Id="1b1a69f8-f6cd-4dde-93b0-e295a15bc399">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release SqlServer" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+    <Build Solution="Debug|*" Project="false" />
+    <Build Solution="Release|*" Project="false" />
+    <Build Solution="Debug All PostGres|*" Project="false" />
+    <Build Solution="Debug API React PostGres|*" Project="false" />
+    <Build Solution="Debug Service PostGres|*" Project="false" />
+    <Build Solution="Release All PostGres|*" Project="false" />
+  </Project>
+  <Project Path="DaySummary.Data/DaySummary.Data.csproj" Id="7641a4d1-0a37-4cf4-910c-3c13589f71c1">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.Domain/DaySummary.Domain.csproj" Id="3d37cc6d-9267-47d9-99f5-78e063f7fc2a">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+  </Project>
+  <Project Path="DaySummary.React/daysummary.react.esproj">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug" />
+    <BuildType Solution="Release All PostGres|*" Project="Release" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release" />
+    <Build Solution="Debug All PostGres|*" />
+    <Build Solution="Debug All SqlServer|*" />
+    <Build Solution="Debug API React PostGres|*" />
+    <Build Solution="Debug API React SqlServer|*" />
+    <Build Solution="Debug|*" />
+    <Build Solution="Release All PostGres|*" />
+    <Build Solution="Release All SqlServer|*" />
+    <Build Solution="Release|*" />
+    <Deploy Solution="Debug|*" />
+    <Deploy Solution="Release All PostGres|*" />
+    <Deploy Solution="Release All SqlServer|*" />
+    <Deploy Solution="Release|*" />
+  </Project>
+  <Project Path="DaySummary.Service/DaySummary.Service.csproj" Id="e7d0f466-9493-4626-96d4-fd2e881dd630">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+    <Build Solution="Debug API React PostGres|*" Project="false" />
+    <Build Solution="Debug API React SqlServer|*" Project="false" />
+  </Project>
+  <Project Path="DaySummary.Test.API/DaySummary.Test.API.csproj" Id="3fc84759-2912-4d9e-8570-607b94019ed3">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+    <Build Solution="Debug Service PostGres|*" Project="false" />
+    <Build Solution="Debug Service SqlServer|*" Project="false" />
+  </Project>
+  <Project Path="DaySummary.Test.Service/DaySummary.Test.Service.csproj" Id="e411b901-3903-4ef7-a8ee-665c7a36b29d">
+    <BuildType Solution="Debug All PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug All SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug API React PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug API React SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Debug Service PostGres|*" Project="Debug PostGres" />
+    <BuildType Solution="Debug Service SqlServer|*" Project="Debug SqlServer" />
+    <BuildType Solution="Release All PostGres|*" Project="Release PostGres" />
+    <BuildType Solution="Release All SqlServer|*" Project="Release SqlServer" />
+    <Build Solution="Debug API React PostGres|*" Project="false" />
+    <Build Solution="Debug API React SqlServer|*" Project="false" />
+  </Project>
+</Solution>
