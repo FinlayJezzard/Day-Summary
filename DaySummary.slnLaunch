@@ -14,7 +14,8 @@
       },
       {
         "Path": "DaySummary.React\\daysummary.react.esproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Server / Chrome"
       }
     ]
   },
@@ -28,7 +29,8 @@
       },
       {
         "Path": "DaySummary.React\\daysummary.react.esproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Server / Chrome"
       }
     ]
   },
@@ -42,7 +44,8 @@
       },
       {
         "Path": "DaySummary.React\\daysummary.react.esproj",
-        "Action": "Start"
+        "Action": "Start",
+        "DebugTarget": "Server / Chrome"
       }
     ]
   }
